@@ -1,8 +1,7 @@
 ### Programming Languages
 #### [Programming Conceptions](https://github.com/AndSoAway/IFQ-A/wiki/Programming-Conceptions)
-#### C++
+#### [C++](https://github.com/AndSoAway/IFQ-A/wiki/Cplusplus)
 #### [Java](https://github.com/AndSoAway/IFQ-A/wiki/Java)
-##### Interface 与 继承的区别
 ### DS & ALG
 ### Networks
 ### OS
