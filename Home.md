@@ -1,11 +1,10 @@
-Welcome to the IFQ-A wiki!
-## Programming Languages
-### [Programming Conceptions](https://github.com/AndSoAway/IFQ-A/wiki/Programming-Conceptions)
-### C++
-### Java
-#### Interface 与 继承的区别
-## DS & ALG
-## Networks
-## OS
-## Databases
-## Design Model
+### Programming Languages
+#### [Programming Conceptions](https://github.com/AndSoAway/IFQ-A/wiki/Programming-Conceptions)
+#### C++
+#### Java
+##### Interface 与 继承的区别
+### DS & ALG
+### Networks
+### OS
+### Databases
+### Design Model
